@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TheThriftyDev — Sovereign Builder Resources</title>
+    <meta name="description" content="A curated toolkit for builders who refuse to rent their tools, data, identity, and infrastructure. Private AI, self-hosted automation, and digital rights guides.">
+    <link rel="canonical" href="https://thethriftydev.com/blog/sovereign-builder-protocol/">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: #1a1a2e;
+            background: #0f0f23;
+            color: #e0e0e0;
+        }
+        .container { max-width: 900px; margin: 0 auto; padding: 2rem 1.5rem; }
+        header { text-align: center; padding: 3rem 0 2rem; border-bottom: 1px solid #2a2a4a; margin-bottom: 2rem; }
+        header h1 { font-size: 2.5rem; color: #fff; margin-bottom: 0.5rem; }
+        header .tagline { font-size: 1.2rem; color: #8888aa; }
+        header .badges { margin-top: 1rem; }
+        header .badges img { display: inline-block; margin: 0 0.25rem; }
+        section { margin-bottom: 3rem; }
+        h2 { font-size: 1.8rem; color: #fff; margin-bottom: 1rem; padding-bottom: 0.5rem; border-bottom: 1px solid #2a2a4a; }
+        h3 { font-size: 1.3rem; color: #ccccee; margin: 1.5rem 0 0.75rem; }
+        p { margin-bottom: 1rem; color: #b0b0cc; }
+        .lead { font-size: 1.15rem; color: #ccccee; }
+        table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+        th, td { text-align: left; padding: 0.75rem; border-bottom: 1px solid #2a2a4a; }
+        th { background: #1a1a2e; color: #fff; font-weight: 600; }
+        td { color: #b0b0cc; }
+        td a { color: #6e9fff; text-decoration: none; }
+        td a:hover { text-decoration: underline; }
+        .layer-table td:first-child { font-weight: 600; color: #fff; }
+        .cta { background: #1a1a2e; border: 1px solid #2a2a4a; border-radius: 8px; padding: 1.5rem; margin: 1.5rem 0; }
+        .cta h3 { margin-top: 0; }
+        .quick-start { background: #1a1a2e; border-left: 3px solid #6e9fff; padding: 1rem 1.5rem; margin: 1rem 0; border-radius: 0 4px 4px 0; }
+        code { background: #2a2a4a; padding: 0.15rem 0.4rem; border-radius: 3px; font-size: 0.9rem; color: #ff9e64; }
+        pre { background: #1a1a2e; border: 1px solid #2a2a4a; border-radius: 6px; padding: 1rem; overflow-x: auto; margin: 1rem 0; }
+        pre code { background: none; color: #e0e0e0; }
+        footer { text-align: center; padding: 2rem 0; border-top: 1px solid #2a2a4a; color: #666; font-size: 0.9rem; }
+        footer a { color: #6e9fff; }
+        .philosophy { font-style: italic; color: #8888aa; font-size: 1.1rem; text-align: center; padding: 2rem 0; }
+        ul { list-style: none; padding-left: 0; }
+        ul li { padding: 0.5rem 0; color: #b0b0cc; }
+        ul li::before { content: "→ "; color: #6e9fff; }
+        a { color: #6e9fff; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>🛡️ TheThriftyDev</h1>
+        <div class="tagline">Sovereign Builder Resources</div>
+        <div class="badges">
+            <img src="https://img.shields.io/badge/Privacy-Digital%20Rights-blue" alt="Privacy & Digital Rights">
+            <img src="https://img.shields.io/badge/AI-Private%20%26%20Local-green" alt="Private AI">
+            <img src="https://img.shields.io/badge/Automation-Self%20Hosted-orange" alt="Self-Hosted Automation">
+            <img src="https://img.shields.io/badge/License-CC0-success" alt="CC0">
+        </div>
+    </header>
+
+    <p class="lead">A curated, opinionated toolkit for builders who refuse to rent their tools, data, identity, and infrastructure from corporations that have spent the last two decades consolidating control over the internet.</p>
+
+    <p>This is the practical companion to the <a href="https://thethriftydev.com/blog/sovereign-builder-protocol/">Sovereign Builder Protocol</a> — the actual tools, guides, and architecture patterns that make sovereign building possible in 2026.</p>
+
+    <section>
+        <h2>📐 The Seven Layers</h2>
+        <p>Sovereign building means making deliberate choices about which layers of your stack you own and which you rent, with a strong default toward ownership of anything that would be catastrophic to lose.</p>
+        
+        <table class="layer-table">
+            <thead>
+                <tr><th>Layer</th><th>Own It</th><th>Rent It (With Migration Plan)</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Compute</td><td>VPS, home server, Docker</td><td>AWS/GCP (know how to migrate)</td></tr>
+                <tr><td>Data</td><td>Self-hosted, client-side encrypted</td><td>Encrypted cloud (Cryptomator)</td></tr>
+                <tr><td>Communication</td><td>Nostr, Meshtastic</td><td>ProtonMail, Tutanota</td></tr>
+                <tr><td>Identity</td><td>Cryptographic key pairs</td><td>Platform accounts (high risk)</td></tr>
+                <tr><td>Intelligence</td><td>Local LLMs, Venice AI</td><td>Cloud AI for non-sensitive queries</td></tr>
+                <tr><td>Automation</td><td>Self-hosted n8n</td><td>Zapier (prototyping only)</td></tr>
+                <tr><td>Audience</td><td>Email list, Nostr, RSS</td><td>Social media (treat as rented)</td></tr>
+            </tbody>
+        </table>
+        
+        <p><strong>Core principle:</strong> If losing access to a tool, platform, or service would destroy your ability to operate, you should own it or have a portable alternative.</p>
+    </section>
+
+    <section>
+        <h2>🧠 AI & Intelligence</h2>
+        <p>Private AI is the developer edge in 2026. Every prompt you send to a cloud AI provider is potentially logged, reviewed, used for training, or exposed in a breach. The sovereign builder's AI stack has three tiers: local-first, encrypted inference when you need more power, and selective cloud use for non-sensitive queries.</p>
+        
+        <table>
+            <thead><tr><th>Resource</th><th>Type</th></tr></thead>
+            <tbody>
+                <tr><td><a href="https://thethriftydev.com/blog/private-ai-developer-edge-venice-ai-2026/">Private AI Is the New Developer Edge</a></td><td>Guide</td></tr>
+                <tr><td><a href="https://thethriftydev.com/blog/run-your-own-ai-beginners-guide-local-llms-2026/">Run Your Own AI: Local LLM Guide</a></td><td>Tutorial</td></tr>
+                <tr><td><a href="https://thethriftydev.com/blog/glm-5-2-vs-qwen-local/">GLM-5.2 vs Local Qwen vs Opus</a></td><td>Comparison</td></tr>
+                <tr><td><a href="https://thethriftydev.com/blog/mcp-explained-the-usb-c-of-ai-connections/">MCP Protocol Explained</a></td><td>Guide</td></tr>
+                <tr><td><a href="https://thethriftydev.com/blog/openclaw-agentic-framework-setup-guide/">OpenClaw AI Agent Framework</a></td><td>Tutorial</td></tr>
+                <tr><td><a href="https://thethriftydev.com/blog/gpt-5-5-is-here-what-devs-actually-need-to-know/">GPT-5.5 What Devs Need to Know</a></td><td>Analysis</td></tr>
+                <tr><td><a href="https://thethriftydev.com/blog/ai-browser-agents-security-privacy-playbook/">AI Browser Agents Security Playbook</a></td><td>Security</td></tr>
+                <tr><td><a href="https://thethriftydev.com/blog/prompt-engineering-for-normal-people-7-techniques-that-actually-work-2026/">Prompt Engineering That Actually Works</a></td><td>Guide</td></tr>
+                <tr><td><a href="https://thethriftydev.com/blog/ai-tools-hub/">AI Tools & Private AI Hub</a></td><td>Pillar</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>⚙️ Automation & No-Code</h2>
+        <p>Visual workflow builders are the superior tool for most automation work — easier to debug, easier to hand off, easier to modify. A single person running well-designed automations can produce the output of a 5-10 person team.</p>
+        
+        <table>
+            <thead><tr><th>Resource</th><th>Type</th></tr></thead>
+            <tbody>
+                <tr><td><a href="https://thethriftydev.com/blog/the-click-not-code-manifesto-why-visual-workflow-builders-are-the-future-3/">The Click Not Code Manifesto</a></td><td>Philosophy</td></tr>
+                <tr><td><a href="https://thethriftydev.com/blog/n8n-vs-make-com-vs-zapier-which-automation-tool-is-right-for-you-in-2026/">n8n vs Make vs Zapier</a></td><td>Comparison</td></tr>
+                <tr><td><a href="https://thethriftydev.com/blog/n8n-ai-agents-self-hosted-automation-guide-2026/">n8n AI Agents: Self-Hosted Guide</a></td><td>Tutorial</td></tr>
+                <tr><td><a href="https://thethriftydev.com/blog/building-your-first-ai-workflow-a-complete-beginners-guide-2/">Building Your First AI Workflow</a></td><td>Beginner Guide</td></tr>
+                <tr><td><a href="https://thethriftydev.com/blog/why-most-ai-hacks-fail-and-how-to-build-workflows-that-actually-stick/">Why Most AI Hacks Fail</a></td><td>Analysis</td></tr>
+                <tr><td><a href="https://thethriftydev.com/blog/understanding-ai-model-limits-so-you-know-what-to-automate-and-what-to-hand-off-2-3/">AI Model Limits: What to Automate</a></td><td>Framework</td></tr>
+                <tr><td><a href="https://thethriftydev.com/blog/automation-hub/">Automation & No-Code Hub</a></td><td>Pillar</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>🔒 Privacy & Security</h2>
+        <p>Your data is more valuable than your tools. Tools can be replaced. Data, once lost, is gone forever. And data stored on someone else's infrastructure is not yours — it is a guest on their platform, subject to their continued hospitality.</p>
+        
+        <table>
+            <thead><tr><th>Resource</th><th>Type</th></tr></thead>
+            <tbody>
+                <tr><td><a href="https://thethriftydev.com/blog/sovereign-stack-2026/">The 2026 Sovereign Stack</a></td><td>Toolkit</td></tr>
+                <tr><td><a href="https://thethriftydev.com/blog/google-drive-manga-artist-ban-cloud-backup-risk/">Google Drive Manga Artist Ban</a></td><td>Case Study</td></tr>
+                <tr><td><a href="https://thethriftydev.com/blog/delete-yourself-from-data-brokers/">Delete Yourself from Data Brokers</a></td><td>DIY Guide</td></tr>
+                <tr><td><a href="https://thethriftydev.com/blog/google-ai-search-privacy-alternatives/">Google AI Search Privacy Alternatives</a></td><td>Comparison</td></tr>
+                <tr><td><a href="https://thethriftydev.com/blog/privacy-hub/">Privacy & Digital Rights Hub</a></td><td>Pillar</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>📡 Communication & Identity</h2>
+        <p>Communication infrastructure is the layer where sovereignty matters most. If mandatory age verification reaches social media platforms, anonymous speech becomes impossible on centralized services. Build the alternative before you need it.</p>
+        
+        <table>
+            <thead><tr><th>Resource</th><th>Type</th></tr></thead>
+            <tbody>
+                <tr><td><a href="https://thethriftydev.com/blog/mandatory-id-social-media-phone-kyc-nostr/">Nostr: Decentralized Social Protocol</a></td><td>Guide</td></tr>
+                <tr><td><a href="https://thethriftydev.com/blog/meshtastic-build-your-own-off-grid-mesh-network/">Meshtastic: Off-Grid Mesh Networks</a></td><td>Hardware</td></tr>
+                <tr><td><a href="https://thethriftydev.com/blog/sovereign-builder-protocol/">Sovereign Builder Protocol</a></td><td>Pillar</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>⚖️ Digital Rights Tracking</h2>
+        <table>
+            <thead><tr><th>Resource</th><th>Covers</th></tr></thead>
+            <tbody>
+                <tr><td><a href="https://thethriftydev.com/blog/age-verification-creep-tracker/">Age Verification Creep Tracker</a></td><td>KOSA, state laws, EU Chat Control</td></tr>
+                <tr><td><a href="https://thethriftydev.com/blog/fcc-wants-your-id-to-activate-a-phone-privacy-is-dead/">FCC Phone Activation KYC</a></td><td>Threat to anonymous devices</td></tr>
+                <tr><td><a href="https://thethriftydev.com/blog/eu-chat-control-2026-deadline-builders/">EU Chat Control 2026</a></td><td>Scanning encrypted messages</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>🚀 Quick Start (30 Minutes)</h2>
+        
+        <h3>1. Secure Your Data</h3>
+        <div class="quick-start">
+            <p>Install <a href="https://cryptomator.org/">Cryptomator</a> for client-side encrypted cloud storage. Create an encrypted vault in your existing cloud storage. Your provider sees encrypted blobs, not your files.</p>
+        </div>
+
+        <h3>2. Set Up Private AI</h3>
+        <pre><code>curl -fsSL https://ollama.ai/install.sh | sh
+ollama pull qwen2.5-coder:14b
+ollama run qwen2.5-coder:14b "Write a Python function to hash a file"</code></pre>
+
+        <h3>3. Claim Your Nostr Identity</h3>
+        <div class="quick-start">
+            <p>Use any Nostr client (Damus on iOS, Amethyst on Android, Iris.to on web). Generate a new key pair. Save your nsec securely — this IS your identity. No email, no phone, no government ID required.</p>
+        </div>
+
+        <h3>4. Start Self-Hosted Automation</h3>
+        <pre><code>docker run -d --name n8n -p 5678:5678 -v n8n_data:/home/node/.n8n n8nio/n8n</code></pre>
+    </section>
+
+    <section>
+        <h2>📖 Reading Path</h2>
+        <p>Want the full intellectual foundation before touching tools?</p>
+        <ul>
+            <li><a href="https://thethriftydev.com/blog/sovereign-builder-protocol/">What Is the Sovereign Builder Protocol?</a> — The seven layers</li>
+            <li><a href="https://thethriftydev.com/blog/sovereign-stack-2026/">The 2026 Sovereign Stack</a> — What to own, what to rent</li>
+            <li><a href="https://thethriftydev.com/blog/private-ai-developer-edge-venice-ai-2026/">Private AI Is the Developer Edge</a> — Intelligence without surveillance</li>
+            <li><a href="https://thethriftydev.com/blog/the-click-not-code-manifesto-why-visual-workflow-builders-are-the-future-3/">The Click Not Code Manifesto</a> — Visual workflows beat custom code</li>
+            <li><a href="https://thethriftydev.com/blog/mandatory-id-social-media-phone-kyc-nostr/">Nostr & Mandatory ID</a> — Owning your identity</li>
+            <li><a href="https://thethriftydev.com/blog/age-verification-creep-tracker/">Age Verification Creep Tracker</a> — The threat landscape</li>
+        </ul>
+    </section>
+
+    <section>
+        <div class="philosophy">
+            "Build the alternative before you need it. That is the protocol."
+        </div>
+    </section>
+
+    <footer>
+        <p>Maintained by <a href="https://thethriftydev.com">TheThriftyDev</a> · <a href="https://github.com/Detedagowa989/sovereign-builder-resources">GitHub Repo</a> · CC0 Licensed</p>
+    </footer>
+</div>
+</body>
+</html>
